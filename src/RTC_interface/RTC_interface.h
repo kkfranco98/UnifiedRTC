@@ -29,5 +29,8 @@ namespace UnifiedRTC
 
         virtual String get_date_time_in_yyyy_MM_dd_hh_mm_ss();
         virtual String get_date_time_in_yyyy_MM_dd_hh_mm_ss_ms();
+
+        virtual void print_date_time_in_yyyy_MM_dd_hh_mm_ss(Print &out, bool newline) ;
+        virtual void print_date_time_in_yyyy_MM_dd_hh_mm_ss_ms(Print &out, bool newline) ;
     };
 };
