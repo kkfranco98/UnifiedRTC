@@ -1,6 +1,6 @@
 {
     "name": "UnifiedRTC",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "A unified Real Time Clock library for Arduino",
     "keywords": [
         "RTC",
